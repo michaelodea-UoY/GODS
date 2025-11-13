@@ -1,0 +1,16 @@
+{
+  "dcterms": {
+    "title": "Air Quality Dataset",
+    "creator": "National Oceanic and Atmospheric Administration (NOAA)",
+    "subject": "Air pollution; Weather; Environmental data",
+    "description": "Daily air quality measurements for multiple US cities, including ozone, temperature, and wind speed.",
+    "publisher": "U.S. Government Open Data",
+    "date": "2025-10-23",
+    "type": "Dataset",
+    "format": "text/csv",
+    "identifier": "https://data.gov/dataset/airquality",
+    "language": "en",
+    "rights": "Public Domain"
+  },
+  "variables": ["Ozone", "Temp", "Wind"]
+}
